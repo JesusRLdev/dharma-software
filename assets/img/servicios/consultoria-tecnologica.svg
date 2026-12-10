@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="360" viewBox="0 0 600 360" fill="none">
+    <defs>
+        <linearGradient id="background" x1="20" y1="0" x2="580" y2="360" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#153b5c"/>
+            <stop offset="1" stop-color="#07111c"/>
+        </linearGradient>
+    </defs>
+    <rect width="600" height="360" rx="20" fill="url(#background)"/>
+    <circle cx="533" cy="49" r="91" fill="#f0c27a" fill-opacity=".08"/>
+    <rect x="51" y="44" width="356" height="250" rx="16" fill="#f8fbfd"/>
+    <rect x="51" y="44" width="356" height="45" rx="16" fill="#fff"/>
+    <path d="M51 74v15h356V74" fill="#fff"/>
+    <rect x="72" y="60" width="115" height="9" rx="4.5" fill="#123056" fill-opacity=".84"/>
+    <circle cx="371" cy="66" r="4" fill="#70d6a1"/>
+    <text x="76" y="115" fill="#526477" font-family="Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1">OBJETIVOS DEL PROYECTO</text>
+    <rect x="76" y="130" width="144" height="7" rx="3.5" fill="#123056" fill-opacity=".82"/>
+    <rect x="76" y="147" width="105" height="5" rx="2.5" fill="#91a2b3" fill-opacity=".56"/>
+    <rect x="76" y="165" width="146" height="105" rx="10" fill="#eaf4fb"/>
+    <path d="M92 249 122 222l24 14 29-43 30 55" stroke="#1b78aa" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="122" cy="222" r="5" fill="#f0c27a"/>
+    <circle cx="175" cy="193" r="5" fill="#70d6a1"/>
+    <rect x="240" y="132" width="143" height="138" rx="10" fill="#fff" stroke="#dce8f0"/>
+    <rect x="254" y="148" width="76" height="6" rx="3" fill="#123056" fill-opacity=".82"/>
+    <rect x="254" y="164" width="112" height="5" rx="2.5" fill="#91a2b3" fill-opacity=".55"/>
+    <rect x="254" y="177" width="98" height="5" rx="2.5" fill="#91a2b3" fill-opacity=".4"/>
+    <circle cx="273" cy="215" r="18" fill="#dff5ff"/>
+    <path d="m266 215 5 5 10-11" stroke="#1b78aa" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="300" y="207" width="65" height="5" rx="2.5" fill="#123056" fill-opacity=".75"/>
+    <rect x="300" y="219" width="54" height="4" rx="2" fill="#91a2b3" fill-opacity=".55"/>
+    <circle cx="455" cy="181" r="71" fill="#7ad7ff" fill-opacity=".14"/>
+    <circle cx="455" cy="181" r="47" fill="#0d2945" stroke="#7ad7ff" stroke-width="2"/>
+    <path d="M455 151a25 25 0 0 0-15 45c4 3 6 8 6 13h18c0-5 2-10 6-13a25 25 0 0 0-15-45Z" fill="#7ad7ff"/>
+    <path d="M448 214h14m-12 7h10" stroke="#f0c27a" stroke-width="3" stroke-linecap="round"/>
+    <path d="M430 181h-34m117 0h-34m-24-48v11" stroke="#f0c27a" stroke-opacity=".8" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 6"/>
+    <rect x="430" y="277" width="51" height="27" rx="13.5" fill="#fff" fill-opacity=".96"/>
+    <circle cx="445" cy="290" r="5" fill="#70d6a1"/>
+    <rect x="456" y="288" width="16" height="4" rx="2" fill="#123056" fill-opacity=".7"/>
+</svg>

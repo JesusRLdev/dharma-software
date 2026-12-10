@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="360" viewBox="0 0 600 360" fill="none">
+    <defs>
+        <linearGradient id="background" x1="20" y1="0" x2="580" y2="360" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#153b5c"/>
+            <stop offset="1" stop-color="#07111c"/>
+        </linearGradient>
+        <linearGradient id="cover" x1="90" y1="178" x2="308" y2="304" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#7ad7ff"/>
+            <stop offset="1" stop-color="#1b78aa"/>
+        </linearGradient>
+    </defs>
+    <rect width="600" height="360" rx="20" fill="url(#background)"/>
+    <circle cx="542" cy="50" r="88" fill="#7ad7ff" fill-opacity=".08"/>
+    <rect x="38" y="28" width="524" height="304" rx="16" fill="#f8fbfd"/>
+    <rect x="38" y="28" width="524" height="47" rx="16" fill="#fff"/>
+    <path d="M38 61v14h524V61" fill="#fff"/>
+    <rect x="57" y="41" width="20" height="20" rx="6" fill="#123056"/>
+    <path d="M63 56V46h8v10m-6-6h4" stroke="#7ad7ff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="86" y="47" width="88" height="6" rx="3" fill="#123056" fill-opacity=".86"/>
+    <rect x="421" y="48" width="33" height="5" rx="2.5" fill="#8a9baa" fill-opacity=".65"/>
+    <rect x="465" y="48" width="34" height="5" rx="2.5" fill="#8a9baa" fill-opacity=".65"/>
+    <rect x="510" y="41" width="37" height="19" rx="9.5" fill="#123056"/>
+    <rect x="519" y="48" width="19" height="5" rx="2.5" fill="#fff"/>
+    <text x="60" y="105" fill="#1b78aa" font-family="Arial, sans-serif" font-size="9" font-weight="700" letter-spacing="1.5">IDEAS Y RECURSOS</text>
+    <rect x="60" y="116" width="139" height="8" rx="4" fill="#123056" fill-opacity=".9"/>
+    <rect x="60" y="132" width="205" height="5" rx="2.5" fill="#8a9baa" fill-opacity=".55"/>
+    <rect x="60" y="145" width="172" height="5" rx="2.5" fill="#8a9baa" fill-opacity=".4"/>
+    <rect x="60" y="164" width="228" height="140" rx="10" fill="url(#cover)"/>
+    <circle cx="175" cy="217" r="43" fill="#fff" fill-opacity=".16"/>
+    <path d="m132 248 38-47 25 31 16-19 39 48H132v-13Z" fill="#fff" fill-opacity=".87"/>
+    <circle cx="211" cy="196" r="8" fill="#f0c27a"/>
+    <rect x="306" y="168" width="118" height="7" rx="3.5" fill="#123056" fill-opacity=".88"/>
+    <rect x="306" y="184" width="205" height="5" rx="2.5" fill="#8a9baa" fill-opacity=".6"/>
+    <rect x="306" y="197" width="225" height="5" rx="2.5" fill="#8a9baa" fill-opacity=".45"/>
+    <rect x="306" y="219" width="198" height="5" rx="2.5" fill="#8a9baa" fill-opacity=".52"/>
+    <rect x="306" y="232" width="213" height="5" rx="2.5" fill="#8a9baa" fill-opacity=".4"/>
+    <rect x="306" y="245" width="178" height="5" rx="2.5" fill="#8a9baa" fill-opacity=".4"/>
+    <rect x="306" y="270" width="76" height="20" rx="10" fill="#dff5ff"/>
+    <rect x="316" y="278" width="55" height="4" rx="2" fill="#1b78aa"/>
+    <rect x="393" y="270" width="76" height="20" rx="10" fill="#fff0d6"/>
+    <rect x="403" y="278" width="55" height="4" rx="2" fill="#a16b20"/>
+</svg>

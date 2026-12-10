@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none">
+    <defs>
+        <linearGradient id="background" x1="30" y1="0" x2="1170" y2="630" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#102c4a"/>
+            <stop offset="1" stop-color="#07111c"/>
+        </linearGradient>
+        <linearGradient id="screen" x1="120" y1="100" x2="1050" y2="515" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#fff"/>
+            <stop offset="1" stop-color="#eaf4fb"/>
+        </linearGradient>
+        <linearGradient id="cover" x1="703" y1="190" x2="920" y2="330" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#1b78aa"/>
+            <stop offset="1" stop-color="#7ad7ff"/>
+        </linearGradient>
+        <filter id="shadow" x="30" y="12" width="1140" height="620" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+            <feGaussianBlur in="SourceAlpha" stdDeviation="18"/>
+            <feOffset dy="16"/>
+            <feComponentTransfer>
+                <feFuncA type="linear" slope=".28"/>
+            </feComponentTransfer>
+            <feMerge>
+                <feMergeNode/>
+                <feMergeNode in="SourceGraphic"/>
+            </feMerge>
+        </filter>
+    </defs>
+    <rect width="1200" height="630" rx="28" fill="url(#background)"/>
+    <circle cx="1056" cy="72" r="152" fill="#7ad7ff" fill-opacity=".08"/>
+    <circle cx="130" cy="584" r="205" fill="#f0c27a" fill-opacity=".06"/>
+    <g filter="url(#shadow)">
+        <rect x="76" y="45" width="1048" height="468" rx="22" fill="#102238" stroke="#7ad7ff" stroke-opacity=".35" stroke-width="2"/>
+        <circle cx="105" cy="70" r="6" fill="#f07878"/>
+        <circle cx="127" cy="70" r="6" fill="#f0c27a"/>
+        <circle cx="149" cy="70" r="6" fill="#70d6a1"/>
+        <rect x="101" y="91" width="998" height="398" rx="8" fill="url(#screen)"/>
+        <rect x="101" y="91" width="998" height="53" rx="8" fill="#fff"/>
+        <path d="M101 136h998" stroke="#dce8f0"/>
+        <rect x="126" y="105" width="27" height="27" rx="8" fill="#123056"/>
+        <path d="M134 125v-13h11v13M137 117h5" stroke="#7ad7ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="162" y="123" fill="#123056" font-family="Arial, sans-serif" font-size="17" font-weight="700">Dharma Software</text>
+        <text x="768" y="122" fill="#526477" font-family="Arial, sans-serif" font-size="12">INICIO</text>
+        <text x="829" y="122" fill="#526477" font-family="Arial, sans-serif" font-size="12">SERVICIOS</text>
+        <text x="916" y="122" fill="#526477" font-family="Arial, sans-serif" font-size="12">BLOG</text>
+        <rect x="984" y="105" width="91" height="27" rx="13.5" fill="#123056"/>
+        <text x="1002" y="123" fill="#fff" font-family="Arial, sans-serif" font-size="11" font-weight="700">CONTACTO</text>
+        <text x="138" y="199" fill="#1b78aa" font-family="Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="2">PRESENCIA DIGITAL PARA TU NEGOCIO</text>
+        <text x="138" y="244" fill="#123056" font-family="Arial, sans-serif" font-size="30" font-weight="700">Tu negocio merece</text>
+        <text x="138" y="282" fill="#123056" font-family="Arial, sans-serif" font-size="30" font-weight="700">una gran página web.</text>
+        <text x="138" y="312" fill="#526477" font-family="Arial, sans-serif" font-size="13">Sitios informativos y blogs que cuentan lo que haces</text>
+        <text x="138" y="333" fill="#526477" font-family="Arial, sans-serif" font-size="13">y ayudan a que tus clientes te encuentren.</text>
+        <rect x="138" y="355" width="160" height="37" rx="18.5" fill="#123056"/>
+        <text x="156" y="379" fill="#fff" font-family="Arial, sans-serif" font-size="12" font-weight="700">Hablemos de tu idea</text>
+        <rect x="699" y="165" width="315" height="282" rx="14" fill="#fff" stroke="#dce8f0"/>
+        <rect x="716" y="182" width="281" height="141" rx="9" fill="url(#cover)"/>
+        <circle cx="856" cy="247" r="42" fill="#fff" fill-opacity=".14"/>
+        <path d="m835 255 20-28 15 18 10-12 23 32h-68z" fill="#fff" fill-opacity=".85"/>
+        <circle cx="875" cy="222" r="8" fill="#f0c27a"/>
+        <text x="718" y="348" fill="#1b78aa" font-family="Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1">IDEAS PARA CRECER</text>
+        <rect x="718" y="361" width="215" height="9" rx="4.5" fill="#123056" fill-opacity=".85"/>
+        <rect x="718" y="379" width="252" height="6" rx="3" fill="#91a2b3" fill-opacity=".65"/>
+        <rect x="718" y="393" width="224" height="6" rx="3" fill="#91a2b3" fill-opacity=".45"/>
+        <rect x="718" y="415" width="76" height="8" rx="4" fill="#7ad7ff"/>
+        <rect x="380" y="513" width="441" height="12" rx="6" fill="#aec5d5" fill-opacity=".8"/>
+        <path d="M463 525h275l34 25H430l33-25Z" fill="#dce8f0"/>
+        <path d="M529 530h143l13 11H517l12-11Z" fill="#aec5d5"/>
+        <rect x="924" y="265" width="173" height="298" rx="25" fill="#091522" stroke="#7ad7ff" stroke-opacity=".7" stroke-width="2"/>
+        <rect x="935" y="284" width="151" height="257" rx="16" fill="#fff"/>
+        <rect x="983" y="273" width="54" height="5" rx="2.5" fill="#506276"/>
+        <rect x="948" y="298" width="125" height="82" rx="8" fill="url(#cover)"/>
+        <circle cx="1009" cy="338" r="23" fill="#fff" fill-opacity=".18"/>
+        <path d="m990 345 13-16 10 11 8-8 17 20h-48z" fill="#fff" fill-opacity=".85"/>
+        <rect x="948" y="394" width="100" height="8" rx="4" fill="#123056" fill-opacity=".85"/>
+        <rect x="948" y="412" width="125" height="6" rx="3" fill="#91a2b3" fill-opacity=".55"/>
+        <rect x="948" y="425" width="111" height="6" rx="3" fill="#91a2b3" fill-opacity=".4"/>
+        <rect x="948" y="449" width="125" height="44" rx="7" fill="#eaf4fb"/>
+        <rect x="957" y="458" width="31" height="26" rx="4" fill="#7ad7ff"/>
+        <rect x="995" y="460" width="65" height="5" rx="2.5" fill="#123056" fill-opacity=".75"/>
+        <rect x="995" y="472" width="54" height="5" rx="2.5" fill="#91a2b3" fill-opacity=".6"/>
+    </g>
+    <rect x="34" y="447" width="195" height="48" rx="24" fill="#fff" fill-opacity=".96"/>
+    <circle cx="59" cy="471" r="10" fill="#70d6a1"/>
+    <path d="m54 471 4 4 7-8" stroke="#123056" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="78" y="476" fill="#123056" font-family="Arial, sans-serif" font-size="13" font-weight="700">Diseño adaptable</text>
+</svg>

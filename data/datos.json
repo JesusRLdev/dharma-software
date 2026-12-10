@@ -5,6 +5,11 @@
       "icono": "fas fa-laptop-code"
     },
     {
+      "nombre": "Sitios web informativos y blogs",
+      "descripcion": "Creamos páginas para presentar los servicios de tu negocio y blogs para compartir artículos, con contenido organizado y diseño adaptable a dispositivos móviles.",
+      "icono": "fas fa-file-alt"
+    },
+    {
       "nombre": "Aplicaciones Móviles",
       "descripcion": "Desarrollamos aplicaciones móviles para iOS y Android, optimizadas para el rendimiento.",
       "icono": "fas fa-mobile-alt"

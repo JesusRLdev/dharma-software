@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="360" viewBox="0 0 600 360" fill="none">
+    <defs>
+        <linearGradient id="background" x1="20" y1="0" x2="580" y2="360" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#153b5c"/>
+            <stop offset="1" stop-color="#07111c"/>
+        </linearGradient>
+    </defs>
+    <rect width="600" height="360" rx="20" fill="url(#background)"/>
+    <circle cx="76" cy="316" r="112" fill="#7ad7ff" fill-opacity=".07"/>
+    <rect x="47" y="54" width="326" height="245" rx="15" fill="#f8fbfd"/>
+    <rect x="47" y="54" width="326" height="43" rx="15" fill="#fff"/>
+    <path d="M47 83v14h326V83" fill="#fff"/>
+    <rect x="66" y="71" width="104" height="9" rx="4.5" fill="#123056" fill-opacity=".84"/>
+    <circle cx="339" cy="76" r="4" fill="#70d6a1"/>
+    <text x="68" y="123" fill="#526477" font-family="Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1">SISTEMA EN BUEN ESTADO</text>
+    <rect x="68" y="139" width="171" height="7" rx="3.5" fill="#123056" fill-opacity=".82"/>
+    <rect x="68" y="163" width="284" height="46" rx="9" fill="#eaf4fb"/>
+    <circle cx="91" cy="186" r="13" fill="#d9f5e8"/>
+    <path d="m85 186 4 4 8-9" stroke="#237c53" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="116" y="178" width="115" height="5" rx="2.5" fill="#123056" fill-opacity=".78"/>
+    <rect x="116" y="189" width="87" height="4" rx="2" fill="#91a2b3" fill-opacity=".55"/>
+    <circle cx="327" cy="186" r="4" fill="#70d6a1"/>
+    <rect x="68" y="221" width="284" height="46" rx="9" fill="#eaf4fb"/>
+    <circle cx="91" cy="244" r="13" fill="#dff5ff"/>
+    <path d="m85 244 4 4 8-9" stroke="#1b78aa" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="116" y="236" width="126" height="5" rx="2.5" fill="#123056" fill-opacity=".78"/>
+    <rect x="116" y="247" width="101" height="4" rx="2" fill="#91a2b3" fill-opacity=".55"/>
+    <circle cx="327" cy="244" r="4" fill="#70d6a1"/>
+    <circle cx="474" cy="177" r="84" fill="#7ad7ff" fill-opacity=".11"/>
+    <path d="m523 123 31-18 25 25-18 31-18-4-10 10-4 18 10 10 18-4 10-10 4-18 31-18-18-31-18 31-18 18-10-10-10 10-18 4-18-18 4-18 10-10-4-18Z" fill="#7ad7ff"/>
+    <circle cx="488" cy="190" r="54" fill="#0d2945" stroke="#7ad7ff" stroke-width="2"/>
+    <circle cx="488" cy="190" r="22" fill="#153b5c" stroke="#f0c27a" stroke-width="7"/>
+    <rect x="426" y="278" width="138" height="34" rx="17" fill="#fff" fill-opacity=".96"/>
+    <circle cx="447" cy="295" r="7" fill="#70d6a1"/>
+    <path d="m444 295 2 2 4-5" stroke="#123056" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="461" y="292" width="86" height="5" rx="2.5" fill="#123056" fill-opacity=".74"/>
+</svg>
